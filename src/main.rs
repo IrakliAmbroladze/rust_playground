@@ -1,9 +1,7 @@
-use std::thread;
-
 fn main() {
-    let v = vec![1, 2, 3];
-    let handle = thread::spawn(move || {
-        println!("{:?}", v);
-    });
-    println!("{:?}", v);
+    let x = 42;
+    let y = 43;
+    let var1 = &x;
+    let mut var2 = &x;
+    var2 = &y;
 }
